@@ -1,22 +1,6 @@
 {
  "pending": [
   {
-   "key": "GOLD|coin|coin",
-   "mkt": "GOLD",
-   "agent": "coin",
-   "kind": "coin",
-   "d": "BUY",
-   "model": "code",
-   "signal_ts": "2026-11-25T18:00:00",
-   "stop": 3517.438048824695,
-   "target": 3658.623902350609,
-   "dist": 47.06195117530456,
-   "cost_r": 0.0378702955464206,
-   "trend": "DOWN",
-   "fill_after": "2026-11-25T19:57:04",
-   "stop_kind": "standard 1.5x ATR (no structure)"
-  },
-  {
    "key": "OIL|trend|final",
    "mkt": "OIL",
    "agent": "trend",
@@ -249,22 +233,6 @@
    "stop_kind": "standard 1.5x ATR (no structure)"
   },
   {
-   "key": "OIL|time_machine|block",
-   "mkt": "OIL",
-   "agent": "time_machine",
-   "kind": "tm_block",
-   "d": "BUY",
-   "model": "code",
-   "signal_ts": "2026-11-26T01:00:00",
-   "stop": 83.01399922419576,
-   "target": 85.76200246713584,
-   "dist": 0.916001080980029,
-   "cost_r": 0.09162652975843558,
-   "trend": "UP",
-   "fill_after": "2026-11-26T02:51:24",
-   "stop_kind": "standard 1.5x ATR (no structure)"
-  },
-  {
    "key": "BTC|coin|coin",
    "mkt": "BTC",
    "agent": "coin",
@@ -279,6 +247,40 @@
    "trend": "DOWN",
    "fill_after": "2026-11-29T17:34:03",
    "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "OIL|bear|final",
+   "mkt": "OIL",
+   "agent": "bear",
+   "kind": "final",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-11-30T01:00:00",
+   "stop": 84.63209772684395,
+   "target": 81.20579813762069,
+   "dist": 1.1420998630744208,
+   "cost_r": 0.07310218708810862,
+   "trend": "UP",
+   "fill_after": "2026-11-30T02:45:01",
+   "flag": "",
+   "rule_id": "bear.code"
+  },
+  {
+   "key": "OIL|bear|rule",
+   "mkt": "OIL",
+   "agent": "bear",
+   "kind": "rule",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-11-30T01:00:00",
+   "stop": 84.63209772684395,
+   "target": 81.20579813762069,
+   "dist": 1.1420998630744208,
+   "cost_r": 0.07310218708810862,
+   "trend": "UP",
+   "fill_after": "2026-11-30T02:45:01",
+   "rule_id": "bear.code",
+   "chop": false
   }
  ],
  "graded": [
@@ -25017,6 +25019,44 @@
    "r": -1.201,
    "hit": false,
    "why": "stop"
+  },
+  {
+   "key": "GOLD|coin|coin",
+   "mkt": "GOLD",
+   "agent": "coin",
+   "kind": "coin",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-11-25T18:00:00",
+   "stop": 3517.438048824695,
+   "target": 3658.623902350609,
+   "dist": 47.06195117530456,
+   "cost_r": 0.0378702955464206,
+   "trend": "DOWN",
+   "fill_after": "2026-11-25T19:57:04",
+   "stop_kind": "standard 1.5x ATR (no structure)",
+   "r": 1.76,
+   "hit": true,
+   "why": "target"
+  },
+  {
+   "key": "OIL|time_machine|block",
+   "mkt": "OIL",
+   "agent": "time_machine",
+   "kind": "tm_block",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-11-26T01:00:00",
+   "stop": 83.01399922419576,
+   "target": 85.76200246713584,
+   "dist": 0.916001080980029,
+   "cost_r": 0.09162652975843558,
+   "trend": "UP",
+   "fill_after": "2026-11-26T02:51:24",
+   "stop_kind": "standard 1.5x ATR (no structure)",
+   "r": -1.179,
+   "hit": false,
+   "why": "stop"
   }
  ],
  "vote_log": [
@@ -32127,6 +32167,42 @@
     "mood": "SELL",
     "bull": "WAIT",
     "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "GOLD",
+   "ts": "2026-11-30T01:00:00",
+   "ai": false,
+   "v": {
+    "trend": "WAIT",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "OIL",
+   "ts": "2026-11-30T01:00:00",
+   "ai": false,
+   "v": {
+    "trend": "BUY",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "BUY",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "SELL",
     "time_machine": "WAIT"
    }
   }
