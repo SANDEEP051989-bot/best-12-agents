@@ -148,10 +148,10 @@
  },
  "last_decision": {
   "BTC": {
-   "time": "2026-11-29T17:44:03",
-   "decision": "WAIT",
-   "price": 60039.51171875,
-   "why": "strong zone only 0.00R away"
+   "time": "2026-11-30T00:02:09",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (122 min)"
   },
   "GOLD": {
    "time": "2026-11-29T20:50:16",
