@@ -166,11 +166,6 @@
   ]
  },
  "errors": {
-  "2026-11-09|groq|network": 15,
-  "2026-11-09|openrouter|network": 9,
-  "2026-11-09|gemini|network": 4,
-  "2026-11-09|gemini|503": 2,
-  "2026-11-09|openrouter|429": 9,
   "2026-11-10|gemini|429": 1,
   "2026-11-10|groq|400": 17,
   "2026-11-10|openrouter|429": 24,
@@ -200,20 +195,20 @@
   "2026-11-25|openrouter|429": 9
  },
  "discovered": {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "models": {
    "groq": [
-    "whisper-large-v3",
-    "openai/gpt-oss-120b",
-    "meta-llama/llama-prompt-guard-2-86m",
-    "openai/gpt-oss-20b",
-    "canopylabs/orpheus-v1-english",
-    "qwen/qwen3.8-27b",
-    "canopylabs/orpheus-arabic-saudi",
-    "openai/gpt-oss-safeguard-20b",
-    "whisper-large-v3-turbo",
     "meta-llama/llama-prompt-guard-2-22m",
-    "allam-2-7b"
+    "qwen/qwen3.8-27b",
+    "whisper-large-v3",
+    "allam-2-7b",
+    "canopylabs/orpheus-arabic-saudi",
+    "openai/gpt-oss-20b",
+    "whisper-large-v3-turbo",
+    "meta-llama/llama-prompt-guard-2-86m",
+    "openai/gpt-oss-safeguard-20b",
+    "openai/gpt-oss-120b",
+    "canopylabs/orpheus-v1-english"
    ],
    "openrouter": [
     "baidu/ernie-5.5-flash-preview:free",
