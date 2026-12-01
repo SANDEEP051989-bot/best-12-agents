@@ -144,14 +144,14 @@
  "last_bar": {
   "GOLD": "2026-12-01T03:00:00",
   "OIL": "2026-12-01T03:00:00",
-  "BTC": "2026-11-30T20:00:00"
+  "BTC": "2026-12-01T09:00:00"
  },
  "last_decision": {
   "BTC": {
-   "time": "2026-11-30T21:18:21",
+   "time": "2026-12-01T10:46:41",
    "decision": "WAIT",
-   "price": 58255.62890625,
-   "why": "no valid stop: the stop would need 3.2x ATR (more than 2.0x)"
+   "price": 60892.19140625,
+   "why": "daily view against the trend"
   },
   "GOLD": {
    "time": "2026-12-01T04:57:12",
@@ -167,7 +167,7 @@
   }
  },
  "last_report_sent": {
-  "BTC": "2026-11-30T21:00:00",
+  "BTC": "2026-12-01T10:00:00",
   "GOLD": "2026-12-01T04:00:00",
   "OIL": "2026-12-01T04:00:00"
  },
