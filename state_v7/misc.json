@@ -142,8 +142,8 @@
  },
  "outbox": [],
  "last_bar": {
-  "GOLD": "2026-12-01T03:00:00",
-  "OIL": "2026-12-01T03:00:00",
+  "GOLD": "2026-12-02T20:00:00",
+  "OIL": "2026-12-02T20:00:00",
   "BTC": "2026-12-02T07:00:00"
  },
  "last_decision": {
@@ -154,23 +154,23 @@
    "why": "no trend"
   },
   "GOLD": {
-   "time": "2026-12-02T00:14:53",
-   "decision": "MARKET CLOSED",
-   "price": null,
-   "why": "market closed or data old (135 min)"
+   "time": "2026-12-02T21:58:14",
+   "decision": "WAIT",
+   "price": 3688.0,
+   "why": "daily view against the trend"
   },
   "OIL": {
-   "time": "2026-12-02T00:14:53",
-   "decision": "MARKET CLOSED",
-   "price": null,
-   "why": "market closed or data old (135 min)"
+   "time": "2026-12-02T21:58:14",
+   "decision": "WAIT",
+   "price": 87.44000244140625,
+   "why": "daily view against the trend"
   }
  },
  "last_report_sent": {
   "BTC": "2026-12-02T08:00:00",
-  "GOLD": "2026-12-01T04:00:00",
-  "OIL": "2026-12-01T04:00:00"
+  "GOLD": "2026-12-02T21:00:00",
+  "OIL": "2026-12-02T21:00:00"
  },
- "last_daily_pdf": "2026-12-01",
+ "last_daily_pdf": "2026-12-02",
  "last_weekly_pdf": "2026-W48"
 }
