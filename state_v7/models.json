@@ -166,10 +166,6 @@
   ]
  },
  "errors": {
-  "2026-11-10|gemini|429": 1,
-  "2026-11-10|groq|400": 17,
-  "2026-11-10|openrouter|429": 24,
-  "2026-11-10|gemini|503": 2,
   "2026-11-11|gemini|503": 2,
   "2026-11-11|openrouter|429": 18,
   "2026-11-14|groq|400": 6,
@@ -195,25 +191,25 @@
   "2026-11-25|openrouter|429": 9
  },
  "discovered": {
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "models": {
    "groq": [
+    "openai/gpt-oss-120b",
+    "meta-llama/llama-prompt-guard-2-86m",
+    "whisper-large-v3-turbo",
+    "openai/gpt-oss-safeguard-20b",
     "meta-llama/llama-prompt-guard-2-22m",
-    "qwen/qwen3.8-27b",
-    "whisper-large-v3",
+    "canopylabs/orpheus-v1-english",
     "allam-2-7b",
     "canopylabs/orpheus-arabic-saudi",
-    "openai/gpt-oss-20b",
-    "whisper-large-v3-turbo",
-    "meta-llama/llama-prompt-guard-2-86m",
-    "openai/gpt-oss-safeguard-20b",
-    "openai/gpt-oss-120b",
-    "canopylabs/orpheus-v1-english"
+    "whisper-large-v3",
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-20b"
    ],
    "openrouter": [
+    "scaledown/toolcall:free",
     "baidu/ernie-5.5-flash-preview:free",
     "liquid/lfm-3-1.7b:free",
-    "particle-ai/particle-1:free",
     "recursive/flint-v1.0:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "nvidia/nemotron-3.5-lightning:free",
@@ -227,7 +223,6 @@
    ],
    "gemini": [
     "gemini-2.5-flash",
-    "gemini-2.5-pro",
     "gemini-2.5-flash-preview-tts",
     "gemini-2.5-pro-preview-tts",
     "gemma-4-26b-a4b-it",
@@ -235,6 +230,7 @@
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
     "gemini-pro-latest",
+    "gemini-2.5-pro",
     "gemini-2.5-flash-lite",
     "gemini-2.5-flash-image",
     "gemini-3-flash-preview",
