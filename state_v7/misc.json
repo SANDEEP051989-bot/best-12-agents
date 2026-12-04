@@ -142,8 +142,8 @@
  },
  "outbox": [],
  "last_bar": {
-  "GOLD": "2026-12-03T20:00:00",
-  "OIL": "2026-12-03T20:00:00",
+  "GOLD": "2026-12-04T09:00:00",
+  "OIL": "2026-12-04T09:00:00",
   "BTC": "2026-12-04T06:00:00"
  },
  "last_decision": {
@@ -154,22 +154,22 @@
    "why": "extreme volatility"
   },
   "GOLD": {
-   "time": "2026-12-03T21:45:55",
+   "time": "2026-12-04T11:13:40",
    "decision": "WAIT",
-   "price": 3767.199951171875,
-   "why": "daily view against the trend"
+   "price": 3663.89990234375,
+   "why": "no valid stop: the stop would need 5.8x ATR (more than 2.0x)"
   },
   "OIL": {
-   "time": "2026-12-03T21:45:55",
+   "time": "2026-12-04T11:13:40",
    "decision": "WAIT",
-   "price": 84.22000122070312,
-   "why": "no trend"
+   "price": 82.8499984741211,
+   "why": "no valid stop: the stop would need 6.4x ATR (more than 2.0x)"
   }
  },
  "last_report_sent": {
   "BTC": "2026-12-04T07:00:00",
-  "GOLD": "2026-12-03T21:00:00",
-  "OIL": "2026-12-03T21:00:00"
+  "GOLD": "2026-12-04T10:00:00",
+  "OIL": "2026-12-04T10:00:00"
  },
  "last_daily_pdf": "2026-12-03",
  "last_weekly_pdf": "2026-W48"
