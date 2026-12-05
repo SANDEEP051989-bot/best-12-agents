@@ -154,16 +154,16 @@
    "why": "extreme volatility"
   },
   "GOLD": {
-   "time": "2026-12-04T19:52:48",
-   "decision": "WAIT",
-   "price": 3791.300048828125,
-   "why": "daily view against the trend"
+   "time": "2026-12-05T02:38:14",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (278 min)"
   },
   "OIL": {
-   "time": "2026-12-04T19:52:48",
-   "decision": "WAIT",
-   "price": 83.30999755859375,
-   "why": "too close to Friday's close (gold and WTI are closed before the weekend)"
+   "time": "2026-12-05T02:38:14",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (278 min)"
   }
  },
  "last_report_sent": {
