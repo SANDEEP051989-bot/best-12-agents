@@ -823,6 +823,21 @@
    "trend": "DOWN",
    "fill_after": "2026-12-06T16:50:43",
    "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "BTC|time_machine|block",
+   "mkt": "BTC",
+   "agent": "time_machine",
+   "kind": "tm_block",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-06T22:00:00",
+   "stop": 47257.9041748089,
+   "target": 42793.2072753822,
+   "dist": 1488.2322998089003,
+   "cost_r": 0.03690526422323489,
+   "trend": "DOWN",
+   "fill_after": "2026-12-06T23:06:23"
   }
  ],
  "graded": [
@@ -37054,6 +37069,24 @@
   {
    "mkt": "BTC",
    "ts": "2026-12-06T16:00:00",
+   "ai": true,
+   "v": {
+    "trend": "SELL",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "SELL",
+    "bull": "BUY",
+    "bear": "SELL",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-06T22:00:00",
    "ai": true,
    "v": {
     "trend": "SELL",
