@@ -854,6 +854,23 @@
    "cost_r": 0.01863633402793353,
    "trend": "DOWN",
    "fill_after": "2026-12-05T16:56:52"
+  },
+  {
+   "key": "BTC|bull|final",
+   "mkt": "BTC",
+   "agent": "bull",
+   "kind": "final",
+   "d": "BUY",
+   "model": "Gemini gemini-3.5-flash-lite",
+   "signal_ts": "2026-12-06T06:00:00",
+   "stop": 42118.54988264795,
+   "target": 46497.16976595409,
+   "dist": 1459.539961102045,
+   "cost_r": 0.035828897602101235,
+   "trend": "DOWN",
+   "fill_after": "2026-12-06T07:10:24",
+   "flag": "",
+   "rule_id": "bull.ai"
   }
  ],
  "graded": [
@@ -36697,6 +36714,24 @@
     "mood": "SELL",
     "bull": "WAIT",
     "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-06T06:00:00",
+   "ai": true,
+   "v": {
+    "trend": "SELL",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "SELL",
+    "bull": "BUY",
+    "bear": "SELL",
     "time_machine": "WAIT"
    }
   }
