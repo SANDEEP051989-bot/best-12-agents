@@ -198,7 +198,6 @@
   ]
  },
  "errors": {
-  "2026-11-15|openrouter|429": 15,
   "2026-11-16|groq|400": 36,
   "2026-11-16|openrouter|429": 27,
   "2026-11-16|gemini|network": 1,
@@ -221,20 +220,20 @@
   "2026-12-06|openrouter|429": 15
  },
  "discovered": {
-  "day": "2026-12-06",
+  "day": "2026-12-07",
   "models": {
    "groq": [
+    "meta-llama/llama-prompt-guard-2-22m",
     "meta-llama/llama-prompt-guard-2-86m",
+    "allam-2-7b",
     "qwen/qwen3.8-27b",
     "whisper-large-v3-turbo",
+    "openai/gpt-oss-safeguard-20b",
     "whisper-large-v3",
     "openai/gpt-oss-120b",
-    "allam-2-7b",
+    "openai/gpt-oss-20b",
     "canopylabs/orpheus-v1-english",
-    "openai/gpt-oss-safeguard-20b",
-    "meta-llama/llama-prompt-guard-2-22m",
-    "canopylabs/orpheus-arabic-saudi",
-    "openai/gpt-oss-20b"
+    "canopylabs/orpheus-arabic-saudi"
    ],
    "openrouter": [
     "stealth/tinsel-alpha",
@@ -312,6 +311,7 @@
   "2026-W45": true,
   "2026-W46": true,
   "2026-W47": true,
-  "2026-W48": true
+  "2026-W48": true,
+  "2026-W49": true
  }
 }
