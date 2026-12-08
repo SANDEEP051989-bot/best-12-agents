@@ -118,7 +118,9 @@
     "events_sent": [],
     "trail_atr": 3.0,
     "fill_after": "2026-12-07T21:37:36",
-    "daily": "DOWN"
+    "daily": "DOWN",
+    "fill": 47655.08984375,
+    "stop_now": 48898.36248831625
    },
    "GOLD": {
     "mkt": "GOLD",
