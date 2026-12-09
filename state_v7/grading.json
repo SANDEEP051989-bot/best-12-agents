@@ -1,36 +1,6 @@
 {
  "pending": [
   {
-   "key": "BTC|time_machine|block",
-   "mkt": "BTC",
-   "agent": "time_machine",
-   "kind": "tm_block",
-   "d": "SELL",
-   "model": "code",
-   "signal_ts": "2026-12-08T06:00:00",
-   "stop": 48465.59378690491,
-   "target": 45792.00773869019,
-   "dist": 891.1953494049051,
-   "cost_r": 0.06405921907370961,
-   "trend": "DOWN",
-   "fill_after": "2026-12-08T07:28:06"
-  },
-  {
-   "key": "BTC|power_trend|test",
-   "mkt": "BTC",
-   "agent": "power_trend",
-   "kind": "power",
-   "d": "SELL",
-   "model": "code",
-   "signal_ts": "2026-12-09T04:00:00",
-   "stop": 48281.78765287118,
-   "target": 45988.35047550765,
-   "dist": 764.4790591211755,
-   "cost_r": 0.07458774656044802,
-   "trend": "NONE",
-   "fill_after": "2026-12-09T05:27:56"
-  },
-  {
    "key": "GOLD|trend|final",
    "mkt": "GOLD",
    "agent": "trend",
@@ -31352,6 +31322,42 @@
    "r": -0.8,
    "hit": false,
    "why": "stop"
+  },
+  {
+   "key": "BTC|time_machine|block",
+   "mkt": "BTC",
+   "agent": "time_machine",
+   "kind": "tm_block",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-08T06:00:00",
+   "stop": 48465.59378690491,
+   "target": 45792.00773869019,
+   "dist": 891.1953494049051,
+   "cost_r": 0.06405921907370961,
+   "trend": "DOWN",
+   "fill_after": "2026-12-08T07:28:06",
+   "r": -1.049,
+   "hit": false,
+   "why": "stop"
+  },
+  {
+   "key": "BTC|power_trend|test",
+   "mkt": "BTC",
+   "agent": "power_trend",
+   "kind": "power",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-09T04:00:00",
+   "stop": 48281.78765287118,
+   "target": 45988.35047550765,
+   "dist": 764.4790591211755,
+   "cost_r": 0.07458774656044802,
+   "trend": "NONE",
+   "fill_after": "2026-12-09T05:27:56",
+   "r": -1.061,
+   "hit": false,
+   "why": "stop"
   }
  ],
  "vote_log": [
@@ -39260,6 +39266,24 @@
   {
    "mkt": "OIL",
    "ts": "2026-12-09T13:00:00",
+   "ai": false,
+   "v": {
+    "trend": "WAIT",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-09T19:00:00",
    "ai": false,
    "v": {
     "trend": "WAIT",
