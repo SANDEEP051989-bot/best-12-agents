@@ -154,16 +154,16 @@
    "why": "no trend"
   },
   "GOLD": {
-   "time": "2026-12-09T15:24:22",
-   "decision": "WAIT",
-   "price": 3804.0,
-   "why": "daily view against the trend"
+   "time": "2026-12-10T05:55:44",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (116 min)"
   },
   "OIL": {
-   "time": "2026-12-09T15:24:22",
-   "decision": "WAIT",
-   "price": 82.88999938964844,
-   "why": "no trend"
+   "time": "2026-12-10T05:55:44",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (176 min)"
   }
  },
  "last_report_sent": {

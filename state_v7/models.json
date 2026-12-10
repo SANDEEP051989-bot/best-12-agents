@@ -257,20 +257,20 @@
   "2026-12-08|openrouter|429": 9
  },
  "discovered": {
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "models": {
    "groq": [
-    "qwen/qwen3.8-27b",
-    "canopylabs/orpheus-arabic-saudi",
-    "whisper-large-v3",
-    "meta-llama/llama-prompt-guard-2-86m",
-    "meta-llama/llama-prompt-guard-2-22m",
-    "whisper-large-v3-turbo",
-    "openai/gpt-oss-20b",
-    "allam-2-7b",
     "openai/gpt-oss-safeguard-20b",
+    "meta-llama/llama-prompt-guard-2-22m",
+    "openai/gpt-oss-20b",
+    "whisper-large-v3-turbo",
+    "allam-2-7b",
+    "canopylabs/orpheus-v1-english",
     "openai/gpt-oss-120b",
-    "canopylabs/orpheus-v1-english"
+    "canopylabs/orpheus-arabic-saudi",
+    "qwen/qwen3.8-27b",
+    "meta-llama/llama-prompt-guard-2-86m",
+    "whisper-large-v3"
    ],
    "openrouter": [
     "meta/muse-ember-1.1:free",
@@ -278,7 +278,6 @@
     "recursive/flint-v1.1:free",
     "scaledown/toolcall:free",
     "liquid/lfm-3-1.7b:free",
-    "particle-ai/particle-1:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
