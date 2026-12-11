@@ -238,7 +238,6 @@
   ]
  },
  "errors": {
-  "2026-11-19|openrouter|429": 9,
   "2026-11-21|groq|400": 4,
   "2026-11-21|openrouter|429": 3,
   "2026-11-22|groq|400": 4,
@@ -257,19 +256,19 @@
   "2026-12-08|openrouter|429": 9
  },
  "discovered": {
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "models": {
    "groq": [
-    "openai/gpt-oss-safeguard-20b",
     "meta-llama/llama-prompt-guard-2-22m",
-    "openai/gpt-oss-20b",
-    "whisper-large-v3-turbo",
-    "allam-2-7b",
-    "canopylabs/orpheus-v1-english",
-    "openai/gpt-oss-120b",
-    "canopylabs/orpheus-arabic-saudi",
-    "qwen/qwen3.8-27b",
     "meta-llama/llama-prompt-guard-2-86m",
+    "canopylabs/orpheus-v1-english",
+    "openai/gpt-oss-safeguard-20b",
+    "openai/gpt-oss-120b",
+    "allam-2-7b",
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-20b",
+    "canopylabs/orpheus-arabic-saudi",
+    "whisper-large-v3-turbo",
     "whisper-large-v3"
    ],
    "openrouter": [
@@ -334,6 +333,7 @@
     "gemini-3.8-flash-lite-tts",
     "gemini-robotics-er-2-preview",
     "gemini-2.5-computer-use-preview-10-2025",
+    "gemini-transcribe-1",
     "antigravity-preview-05-2026",
     "antigravity-preview-09-2026",
     "antigravity-preview-latest",
