@@ -154,16 +154,16 @@
    "why": "only 4.05886 SELL votes (need 6)"
   },
   "GOLD": {
-   "time": "2026-12-11T12:16:48",
-   "decision": "WAIT",
-   "price": 3751.699951171875,
-   "why": "no trend"
+   "time": "2026-12-12T06:05:12",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (485 min)"
   },
   "OIL": {
-   "time": "2026-12-11T12:16:48",
-   "decision": "WAIT",
-   "price": 77.36000061035156,
-   "why": "burst / funding shock - wait one candle"
+   "time": "2026-12-12T06:05:12",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (485 min)"
   }
  },
  "last_report_sent": {

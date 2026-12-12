@@ -258,20 +258,20 @@
   "2026-12-11|openrouter|429": 9
  },
  "discovered": {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "models": {
    "groq": [
-    "meta-llama/llama-prompt-guard-2-22m",
-    "meta-llama/llama-prompt-guard-2-86m",
-    "canopylabs/orpheus-v1-english",
-    "openai/gpt-oss-safeguard-20b",
-    "openai/gpt-oss-120b",
-    "allam-2-7b",
     "qwen/qwen3.8-27b",
-    "openai/gpt-oss-20b",
-    "canopylabs/orpheus-arabic-saudi",
+    "allam-2-7b",
+    "canopylabs/orpheus-v1-english",
+    "whisper-large-v3",
     "whisper-large-v3-turbo",
-    "whisper-large-v3"
+    "canopylabs/orpheus-arabic-saudi",
+    "meta-llama/llama-prompt-guard-2-22m",
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-safeguard-20b",
+    "meta-llama/llama-prompt-guard-2-86m",
+    "openai/gpt-oss-120b"
    ],
    "openrouter": [
     "meta/muse-ember-1.1:free",
