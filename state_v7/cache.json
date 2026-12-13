@@ -5,8 +5,8 @@
   "avg30": 10.033333333333333
  },
  "flows": {
-  "day": "2026-12-12",
-  "tried": "2026-12-12T22:40:39",
+  "day": "2026-12-13",
+  "tried": "2026-12-13T10:13:49",
   "cot_GOLD": {
    "net": 98851.0,
    "rank": 0.17419354838709677
@@ -24,57 +24,42 @@
  "events": {
   "events": [
    {
-    "title": "Treasury Sec Bessent Speaks",
-    "time": "2026-12-08T14:30:00",
+    "title": "Core PPI m/m",
+    "time": "2026-12-15T13:30:00",
+    "impact": "High"
+   },
+   {
+    "title": "PPI m/m",
+    "time": "2026-12-15T13:30:00",
+    "impact": "High"
+   },
+   {
+    "title": "Core Retail Sales m/m",
+    "time": "2026-12-16T13:30:00",
+    "impact": "High"
+   },
+   {
+    "title": "Retail Sales m/m",
+    "time": "2026-12-16T13:30:00",
+    "impact": "High"
+   },
+   {
+    "title": "Philly Fed Manufacturing Index",
+    "time": "2026-12-17T13:30:00",
     "impact": "Medium"
    },
    {
-    "title": "Federal Funds Rate",
-    "time": "2026-12-09T19:00:00",
-    "impact": "High"
+    "title": "Revised UoM Consumer Sentiment",
+    "time": "2026-12-18T15:00:00",
+    "impact": "Medium"
    },
    {
-    "title": "FOMC Economic Projections",
-    "time": "2026-12-09T19:00:00",
-    "impact": "High"
-   },
-   {
-    "title": "FOMC Statement",
-    "time": "2026-12-09T19:00:00",
-    "impact": "High"
-   },
-   {
-    "title": "FOMC Press Conference",
-    "time": "2026-12-09T19:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "Core CPI m/m",
-    "time": "2026-12-10T13:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "Core CPI y/y",
-    "time": "2026-12-10T13:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "CPI m/m",
-    "time": "2026-12-10T13:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "CPI y/y",
-    "time": "2026-12-10T13:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "FOMC Member Waller Speaks",
-    "time": "2026-12-11T19:00:00",
+    "title": "Revised UoM Inflation Expectations",
+    "time": "2026-12-18T15:00:00",
     "impact": "Medium"
    }
   ],
-  "fetched": "2026-12-12T22:40:39"
+  "fetched": "2026-12-13T10:13:49"
  },
  "news_seen": {
   "BTC|3008abeb7f18": "2026-12-11T20:44:45",
