@@ -1,24 +1,6 @@
 {
  "pending": [
   {
-   "key": "BTC|bull|final",
-   "mkt": "BTC",
-   "agent": "bull",
-   "kind": "final",
-   "d": "BUY",
-   "model": "Gemini gemini-3.5-flash-lite",
-   "signal_ts": "2026-12-11T19:00:00",
-   "stop": 45845.37982241021,
-   "target": 48151.54504267959,
-   "dist": 768.7217400897944,
-   "cost_r": 0.07276615055594239,
-   "trend": "DOWN",
-   "fill_after": "2026-12-11T20:34:45",
-   "flag": "",
-   "rule_id": "bull.ai",
-   "stop_kind": "standard 1.5x ATR (no structure)"
-  },
-  {
    "key": "BTC|bull|rule",
    "mkt": "BTC",
    "agent": "bull",
@@ -35,6 +17,40 @@
    "rule_id": "bull.code",
    "chop": false,
    "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "BTC|bear|final",
+   "mkt": "BTC",
+   "agent": "bear",
+   "kind": "final",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-13T01:00:00",
+   "stop": 48297.46909046707,
+   "target": 46981.48760031586,
+   "dist": 438.6604967170714,
+   "cost_r": 0.13092259444903181,
+   "trend": "NONE",
+   "fill_after": "2026-12-13T02:37:44",
+   "flag": "",
+   "rule_id": "bear.code"
+  },
+  {
+   "key": "BTC|bear|rule",
+   "mkt": "BTC",
+   "agent": "bear",
+   "kind": "rule",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-13T01:00:00",
+   "stop": 48297.46909046707,
+   "target": 46981.48760031586,
+   "dist": 438.6604967170714,
+   "cost_r": 0.13092259444903181,
+   "trend": "NONE",
+   "fill_after": "2026-12-13T02:37:44",
+   "rule_id": "bear.code",
+   "chop": false
   }
  ],
  "graded": [
@@ -33123,6 +33139,27 @@
    "r": -1.236,
    "hit": false,
    "why": "stop"
+  },
+  {
+   "key": "BTC|bull|final",
+   "mkt": "BTC",
+   "agent": "bull",
+   "kind": "final",
+   "d": "BUY",
+   "model": "Gemini gemini-3.5-flash-lite",
+   "signal_ts": "2026-12-11T19:00:00",
+   "stop": 45845.37982241021,
+   "target": 48151.54504267959,
+   "dist": 768.7217400897944,
+   "cost_r": 0.07276615055594239,
+   "trend": "DOWN",
+   "fill_after": "2026-12-11T20:34:45",
+   "flag": "",
+   "rule_id": "bull.ai",
+   "stop_kind": "standard 1.5x ATR (no structure)",
+   "r": 2.09,
+   "hit": true,
+   "why": "target"
   }
  ],
  "vote_log": [
@@ -41205,6 +41242,24 @@
     "mood": "WAIT",
     "bull": "BUY",
     "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-13T01:00:00",
+   "ai": false,
+   "v": {
+    "trend": "WAIT",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "SELL",
     "time_machine": "WAIT"
    }
   }
