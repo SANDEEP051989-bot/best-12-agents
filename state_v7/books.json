@@ -120,7 +120,9 @@
     "events_sent": [],
     "trail_atr": 3.0,
     "fill_after": "2026-12-14T01:59:05",
-    "daily": "DOWN"
+    "daily": "DOWN",
+    "fill": 77.51000213623047,
+    "stop_now": 78.83746939374846
    }
   },
   "closed": [
