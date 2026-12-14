@@ -9,7 +9,7 @@
   "groq|openai/gpt-oss-20b": 0,
   "gemini|gemini-3.5-flash-lite": 0,
   "groq|qwen/qwen3.8-27b": 0,
-  "openrouter|google/gemma-4-31b-it:free": 0,
+  "openrouter|google/gemma-4-31b-it:free": 2,
   "groq|llama-3.3-70b-versatile": 1,
   "groq|openai/gpt-oss-120b": 0,
   "openrouter|nvidia/nemotron-3-ultra-550b-a55b:free": 2,
@@ -235,11 +235,37 @@
   "2026-W50|mood|Groq openai/gpt-oss-20b": [
    3,
    0
+  ],
+  "2026-W51|trend|Groq openai/gpt-oss-20b": [
+   1,
+   0
+  ],
+  "2026-W51|daily_view|Groq openai/gpt-oss-20b": [
+   1,
+   0
+  ],
+  "2026-W51|momentum|Gemini gemini-3.5-flash-lite": [
+   1,
+   0
+  ],
+  "2026-W51|volatility|Groq openai/gpt-oss-120b": [
+   1,
+   0
+  ],
+  "2026-W51|levels|Groq qwen/qwen3.8-27b": [
+   1,
+   0
+  ],
+  "2026-W51|special|Groq openai/gpt-oss-20b": [
+   1,
+   0
+  ],
+  "2026-W51|macro|Groq openai/gpt-oss-120b": [
+   1,
+   0
   ]
  },
  "errors": {
-  "2026-11-22|groq|400": 4,
-  "2026-11-22|openrouter|429": 3,
   "2026-11-23|openrouter|429": 6,
   "2026-11-24|groq|400": 5,
   "2026-11-24|openrouter|429": 9,
@@ -253,23 +279,24 @@
   "2026-12-08|groq|400": 5,
   "2026-12-08|openrouter|429": 9,
   "2026-12-11|groq|400": 5,
-  "2026-12-11|openrouter|429": 9
+  "2026-12-11|openrouter|429": 9,
+  "2026-12-14|openrouter|429": 6
  },
  "discovered": {
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "models": {
    "groq": [
-    "qwen/qwen3.8-27b",
     "openai/gpt-oss-120b",
-    "canopylabs/orpheus-arabic-saudi",
-    "openai/gpt-oss-20b",
-    "meta-llama/llama-prompt-guard-2-22m",
-    "openai/gpt-oss-safeguard-20b",
-    "whisper-large-v3-turbo",
-    "allam-2-7b",
     "whisper-large-v3",
+    "allam-2-7b",
+    "whisper-large-v3-turbo",
     "meta-llama/llama-prompt-guard-2-86m",
-    "canopylabs/orpheus-v1-english"
+    "meta-llama/llama-prompt-guard-2-22m",
+    "canopylabs/orpheus-arabic-saudi",
+    "openai/gpt-oss-safeguard-20b",
+    "qwen/qwen3.8-27b",
+    "canopylabs/orpheus-v1-english",
+    "openai/gpt-oss-20b"
    ],
    "openrouter": [
     "meta/muse-ember-1.1:free",
@@ -348,6 +375,7 @@
   "2026-W46": true,
   "2026-W47": true,
   "2026-W48": true,
-  "2026-W49": true
+  "2026-W49": true,
+  "2026-W50": true
  }
 }
