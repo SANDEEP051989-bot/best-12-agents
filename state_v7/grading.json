@@ -510,6 +510,22 @@
    "cost_r": 0.11856151280483128,
    "trend": "DOWN",
    "fill_after": "2026-12-16T06:58:24"
+  },
+  {
+   "key": "BTC|power_trend|test",
+   "mkt": "BTC",
+   "agent": "power_trend",
+   "kind": "power",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-16T11:00:00",
+   "stop": 44672.98265952257,
+   "target": 42399.06983720487,
+   "dist": 757.9709407725657,
+   "cost_r": 0.0695251113568909,
+   "trend": "DOWN",
+   "fill_after": "2026-12-16T12:08:54",
+   "stop_kind": "standard 1.5x ATR (no structure)"
   }
  ],
  "graded": [
@@ -43312,6 +43328,24 @@
     "macro": "WAIT",
     "news": "WAIT",
     "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-16T11:00:00",
+   "ai": false,
+   "v": {
+    "trend": "SELL",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "SELL",
     "bull": "WAIT",
     "bear": "WAIT",
     "time_machine": "WAIT"
