@@ -274,8 +274,6 @@
   ]
  },
  "errors": {
-  "2026-11-25|groq|400": 2,
-  "2026-11-25|openrouter|429": 9,
   "2026-12-06|groq|400": 9,
   "2026-12-06|openrouter|429": 15,
   "2026-12-07|groq|400": 5,
@@ -290,25 +288,24 @@
   "2026-12-16|openrouter|429": 6
  },
  "discovered": {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "models": {
    "groq": [
+    "qwen/qwen3.8-27b",
     "canopylabs/orpheus-v1-english",
+    "whisper-large-v3-turbo",
+    "whisper-large-v3",
+    "openai/gpt-oss-120b",
+    "meta-llama/llama-prompt-guard-2-22m",
+    "openai/gpt-oss-20b",
     "allam-2-7b",
     "meta-llama/llama-prompt-guard-2-86m",
-    "whisper-large-v3",
-    "openai/gpt-oss-safeguard-20b",
-    "whisper-large-v3-turbo",
-    "meta-llama/llama-prompt-guard-2-22m",
-    "qwen/qwen3.8-27b",
-    "openai/gpt-oss-20b",
-    "openai/gpt-oss-120b",
-    "canopylabs/orpheus-arabic-saudi"
+    "canopylabs/orpheus-arabic-saudi",
+    "openai/gpt-oss-safeguard-20b"
    ],
    "openrouter": [
     "google/lyria-4",
     "scaledown/toolcall-fast:free",
-    "meta/muse-ember-1.1:free",
     "~recursive/flint-latest:free",
     "recursive/flint-v1.1:free",
     "scaledown/toolcall:free",
