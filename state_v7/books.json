@@ -96,7 +96,30 @@
  },
  "trend_twin": {
   "open": {
-   "BTC": null,
+   "BTC": {
+    "mkt": "BTC",
+    "d": "SELL",
+    "signal_ts": "2026-12-18T18:00:00",
+    "entry_plan": 45759.921875,
+    "stop0": 46572.2005090916,
+    "dist": 812.2786340915991,
+    "t": [
+     44947.6432409084,
+     44135.3646068168,
+     43323.0859727252,
+     42510.807338633604
+    ],
+    "cost_r": 0.06760230288638576,
+    "kind": "trend",
+    "risk_pct": 0.5,
+    "risk_rs": 100.0,
+    "open_day": "2026-12-19",
+    "status": "open",
+    "events_sent": [],
+    "trail_atr": 3.0,
+    "fill_after": "2026-12-18T19:32:33",
+    "daily": "DOWN"
+   },
    "GOLD": null,
    "OIL": null
   },

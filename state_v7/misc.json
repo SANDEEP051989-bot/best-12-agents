@@ -144,14 +144,14 @@
  "last_bar": {
   "GOLD": "2026-12-18T14:00:00",
   "OIL": "2026-12-18T14:00:00",
-  "BTC": "2026-12-18T13:00:00"
+  "BTC": "2026-12-18T18:00:00"
  },
  "last_decision": {
   "BTC": {
-   "time": "2026-12-18T14:57:45",
+   "time": "2026-12-18T19:42:33",
    "decision": "WAIT",
-   "price": 44052.91015625,
-   "why": "no valid stop: the stop would need 2.4x ATR (more than 2.0x)"
+   "price": 45759.921875,
+   "why": "strong zone only 0.00R away"
   },
   "GOLD": {
    "time": "2026-12-18T16:28:38",
@@ -167,10 +167,10 @@
   }
  },
  "last_report_sent": {
-  "BTC": "2026-12-18T14:00:00",
+  "BTC": "2026-12-18T19:00:00",
   "GOLD": "2026-12-18T15:00:00",
   "OIL": "2026-12-18T15:00:00"
  },
- "last_daily_pdf": "2026-12-17",
+ "last_daily_pdf": "2026-12-18",
  "last_weekly_pdf": "2026-W50"
 }
