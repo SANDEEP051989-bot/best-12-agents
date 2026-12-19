@@ -304,20 +304,20 @@
   "2026-12-18|gemini|503": 2
  },
  "discovered": {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "models": {
    "groq": [
-    "canopylabs/orpheus-v1-english",
-    "canopylabs/orpheus-arabic-saudi",
-    "openai/gpt-oss-20b",
     "meta-llama/llama-prompt-guard-2-22m",
-    "allam-2-7b",
-    "openai/gpt-oss-120b",
-    "meta-llama/llama-prompt-guard-2-86m",
-    "openai/gpt-oss-safeguard-20b",
-    "whisper-large-v3-turbo",
     "whisper-large-v3",
-    "qwen/qwen3.8-27b"
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-safeguard-20b",
+    "meta-llama/llama-prompt-guard-2-86m",
+    "openai/gpt-oss-120b",
+    "canopylabs/orpheus-arabic-saudi",
+    "allam-2-7b",
+    "whisper-large-v3-turbo",
+    "canopylabs/orpheus-v1-english"
    ],
    "openrouter": [
     "google/lyria-4",
@@ -376,6 +376,8 @@
     "gemini-4-carbon",
     "gemini-4-hydrogen",
     "gemini-4-neon",
+    "gemini-helium",
+    "gemini-4-helium",
     "lyria-3-clip-preview",
     "lyria-3-pro-preview",
     "lyria-3.5",
