@@ -6,7 +6,7 @@
  },
  "flows": {
   "day": "2026-12-20",
-  "tried": "2026-12-20T01:23:09",
+  "tried": "2026-12-20T07:00:14",
   "cot_GOLD": {
    "net": 106910.0,
    "rank": 0.2645161290322581
@@ -24,42 +24,27 @@
  "events": {
   "events": [
    {
-    "title": "Core PPI m/m",
-    "time": "2026-12-15T13:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "PPI m/m",
-    "time": "2026-12-15T13:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "Core Retail Sales m/m",
-    "time": "2026-12-16T13:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "Retail Sales m/m",
-    "time": "2026-12-16T13:30:00",
-    "impact": "High"
-   },
-   {
-    "title": "Philly Fed Manufacturing Index",
-    "time": "2026-12-17T13:30:00",
+    "title": "CB Consumer Confidence",
+    "time": "2026-12-22T15:00:00",
     "impact": "Medium"
    },
    {
-    "title": "Revised UoM Consumer Sentiment",
-    "time": "2026-12-18T15:00:00",
-    "impact": "Medium"
+    "title": "Core PCE Price Index m/m",
+    "time": "2026-12-23T13:30:00",
+    "impact": "High"
    },
    {
-    "title": "Revised UoM Inflation Expectations",
-    "time": "2026-12-18T15:00:00",
+    "title": "Final GDP q/q",
+    "time": "2026-12-23T13:30:00",
+    "impact": "High"
+   },
+   {
+    "title": "Final GDP Price Index q/q",
+    "time": "2026-12-23T13:30:00",
     "impact": "Medium"
    }
   ],
-  "fetched": "2026-12-19T21:38:17"
+  "fetched": "2026-12-20T07:00:14"
  },
  "news_seen": {},
  "last_report_text": {
