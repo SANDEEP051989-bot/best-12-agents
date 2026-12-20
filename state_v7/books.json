@@ -118,7 +118,9 @@
     "events_sent": [],
     "trail_atr": 3.0,
     "fill_after": "2026-12-19T22:47:51",
-    "daily": "DOWN"
+    "daily": "DOWN",
+    "fill": 47128.2109375,
+    "stop_now": 46563.00067783827
    },
    "GOLD": null,
    "OIL": null

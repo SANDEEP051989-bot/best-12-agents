@@ -897,6 +897,40 @@
    "rule_id": "bull.code",
    "chop": false,
    "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "BTC|bear|final",
+   "mkt": "BTC",
+   "agent": "bear",
+   "kind": "final",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-20T00:00:00",
+   "stop": 47400.47941684186,
+   "target": 46040.580228816274,
+   "dist": 453.29972934186156,
+   "cost_r": 0.12428115875293859,
+   "trend": "UP",
+   "fill_after": "2026-12-20T01:40:44",
+   "flag": "",
+   "rule_id": "bear.code"
+  },
+  {
+   "key": "BTC|bear|rule",
+   "mkt": "BTC",
+   "agent": "bear",
+   "kind": "rule",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-20T00:00:00",
+   "stop": 47400.47941684186,
+   "target": 46040.580228816274,
+   "dist": 453.29972934186156,
+   "cost_r": 0.12428115875293859,
+   "trend": "UP",
+   "fill_after": "2026-12-20T01:40:44",
+   "rule_id": "bear.code",
+   "chop": false
   }
  ],
  "graded": [
@@ -48063,6 +48097,24 @@
     "mood": "BUY",
     "bull": "BUY",
     "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-20T00:00:00",
+   "ai": false,
+   "v": {
+    "trend": "BUY",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "BUY",
+    "bull": "WAIT",
+    "bear": "SELL",
     "time_machine": "WAIT"
    }
   }
