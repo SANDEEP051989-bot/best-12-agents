@@ -154,16 +154,16 @@
    "why": "daily view against the trend"
   },
   "GOLD": {
-   "time": "2026-12-20T18:46:04",
+   "time": "2026-12-20T22:43:58",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (2686 min)"
+   "why": "market closed or data old (2924 min)"
   },
   "OIL": {
-   "time": "2026-12-20T18:46:04",
+   "time": "2026-12-20T22:43:58",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (2686 min)"
+   "why": "market closed or data old (2924 min)"
   }
  },
  "last_report_sent": {
