@@ -734,6 +734,54 @@
    "cost_r": 0.08486866854860459,
    "trend": "DOWN",
    "fill_after": "2026-12-21T22:22:30"
+  },
+  {
+   "key": "GOLD|momentum|wait",
+   "mkt": "GOLD",
+   "agent": "momentum",
+   "kind": "wait",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2026-12-22T00:00:00",
+   "stop": 3651.293487054811,
+   "target": 3594.9130258903783,
+   "dist": 18.793487054810925,
+   "cost_r": 0.09664252273688934,
+   "trend": "DOWN",
+   "fill_after": "2026-12-22T01:38:17",
+   "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "OIL|special|wait",
+   "mkt": "OIL",
+   "agent": "special",
+   "kind": "wait",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-12-22T00:00:00",
+   "stop": 81.11499743937274,
+   "target": 83.02000512125451,
+   "dist": 0.6350025606272549,
+   "cost_r": 0.12873963833980046,
+   "trend": "UP",
+   "fill_after": "2026-12-22T01:38:17",
+   "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "OIL|time_machine|block",
+   "mkt": "OIL",
+   "agent": "time_machine",
+   "kind": "tm_block",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-12-22T00:00:00",
+   "stop": 81.11499743937274,
+   "target": 83.02000512125451,
+   "dist": 0.6350025606272549,
+   "cost_r": 0.12873963833980046,
+   "trend": "UP",
+   "fill_after": "2026-12-22T01:38:17",
+   "stop_kind": "standard 1.5x ATR (no structure)"
   }
  ],
  "graded": [
@@ -50139,6 +50187,42 @@
     "bull": "WAIT",
     "bear": "SELL",
     "time_machine": "SELL"
+   }
+  },
+  {
+   "mkt": "GOLD",
+   "ts": "2026-12-22T00:00:00",
+   "ai": false,
+   "v": {
+    "trend": "SELL",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "OIL",
+   "ts": "2026-12-22T00:00:00",
+   "ai": false,
+   "v": {
+    "trend": "BUY",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "WAIT",
+    "time_machine": "WAIT"
    }
   }
  ]
