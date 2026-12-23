@@ -148,10 +148,10 @@
  },
  "last_decision": {
   "BTC": {
-   "time": "2026-12-22T19:13:16",
-   "decision": "WAIT",
-   "price": 45253.96875,
-   "why": "only 2.04971 SELL votes (need 6)"
+   "time": "2026-12-23T00:24:23",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (144 min)"
   },
   "GOLD": {
    "time": "2026-12-22T22:22:34",

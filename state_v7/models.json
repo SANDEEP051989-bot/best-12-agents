@@ -357,29 +357,29 @@
   "2026-12-22|gemini|503": 1
  },
  "discovered": {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "models": {
    "groq": [
-    "meta-llama/llama-prompt-guard-2-22m",
-    "allam-2-7b",
+    "canopylabs/orpheus-arabic-saudi",
     "whisper-large-v3",
+    "openai/gpt-oss-120b",
+    "meta-llama/llama-prompt-guard-2-86m",
+    "whisper-large-v3-turbo",
+    "meta-llama/llama-prompt-guard-2-22m",
     "openai/gpt-oss-20b",
     "qwen/qwen3.8-27b",
-    "canopylabs/orpheus-arabic-saudi",
-    "openai/gpt-oss-safeguard-20b",
-    "whisper-large-v3-turbo",
-    "meta-llama/llama-prompt-guard-2-86m",
-    "openai/gpt-oss-120b",
-    "canopylabs/orpheus-v1-english"
+    "canopylabs/orpheus-v1-english",
+    "allam-2-7b",
+    "openai/gpt-oss-safeguard-20b"
    ],
    "openrouter": [
     "prime-intellect/intellect-4:free",
     "google/lyria-4",
-    "scaledown/toolcall-fast:free",
     "~recursive/flint-latest:free",
     "recursive/flint-v1.1:free",
     "scaledown/toolcall:free",
     "liquid/lfm-3-1.7b:free",
+    "particle-ai/particle-1:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "~z-ai/glm-latest:free",
     "z-ai/glm-5.3:free",
