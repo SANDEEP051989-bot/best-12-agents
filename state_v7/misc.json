@@ -154,16 +154,16 @@
    "why": "daily view against the trend"
   },
   "GOLD": {
-   "time": "2026-12-24T03:39:20",
-   "decision": "WAIT",
-   "price": 3650.0,
-   "why": "no valid stop: the stop would need 4.4x ATR (more than 2.0x)"
+   "time": "2026-12-24T11:53:09",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (413 min)"
   },
   "OIL": {
-   "time": "2026-12-24T03:39:20",
-   "decision": "WAIT",
-   "price": 81.0999984741211,
-   "why": "no valid stop: the stop would need 7.8x ATR (more than 2.0x)"
+   "time": "2026-12-24T11:53:09",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (413 min)"
   }
  },
  "last_report_sent": {
