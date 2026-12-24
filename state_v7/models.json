@@ -357,20 +357,20 @@
   "2026-12-22|gemini|503": 1
  },
  "discovered": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "models": {
    "groq": [
-    "canopylabs/orpheus-arabic-saudi",
+    "canopylabs/orpheus-v1-english",
+    "meta-llama/llama-prompt-guard-2-22m",
+    "allam-2-7b",
+    "openai/gpt-oss-20b",
     "whisper-large-v3",
+    "qwen/qwen3.8-27b",
+    "whisper-large-v3-turbo",
+    "openai/gpt-oss-safeguard-20b",
     "openai/gpt-oss-120b",
     "meta-llama/llama-prompt-guard-2-86m",
-    "whisper-large-v3-turbo",
-    "meta-llama/llama-prompt-guard-2-22m",
-    "openai/gpt-oss-20b",
-    "qwen/qwen3.8-27b",
-    "canopylabs/orpheus-v1-english",
-    "allam-2-7b",
-    "openai/gpt-oss-safeguard-20b"
+    "canopylabs/orpheus-arabic-saudi"
    ],
    "openrouter": [
     "prime-intellect/intellect-4:free",
