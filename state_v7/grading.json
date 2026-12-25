@@ -757,6 +757,36 @@
    "cost_r": 0.07606987904068283,
    "trend": "UP",
    "fill_after": "2026-12-25T17:30:22"
+  },
+  {
+   "key": "BTC|levels|wait",
+   "mkt": "BTC",
+   "agent": "levels",
+   "kind": "wait",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-12-25T21:00:00",
+   "stop": 49028.01871395314,
+   "target": 51276.31022834372,
+   "dist": 749.4305047968592,
+   "cost_r": 0.07970444047869552,
+   "trend": "UP",
+   "fill_after": "2026-12-25T22:36:18"
+  },
+  {
+   "key": "BTC|time_machine|block",
+   "mkt": "BTC",
+   "agent": "time_machine",
+   "kind": "tm_block",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-12-25T21:00:00",
+   "stop": 49028.01871395314,
+   "target": 51276.31022834372,
+   "dist": 749.4305047968592,
+   "cost_r": 0.07970444047869552,
+   "trend": "UP",
+   "fill_after": "2026-12-25T22:36:18"
   }
  ],
  "graded": [
@@ -54470,6 +54500,24 @@
     "momentum": "WAIT",
     "volatility": "WAIT",
     "levels": "SELL",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-25T21:00:00",
+   "ai": false,
+   "v": {
+    "trend": "BUY",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
     "special": "WAIT",
     "macro": "WAIT",
     "news": "WAIT",
