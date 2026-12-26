@@ -761,6 +761,58 @@
    "cost_r": 0.10685520451396621,
    "trend": "UP",
    "fill_after": "2026-12-26T09:35:49"
+  },
+  {
+   "key": "BTC|momentum|final",
+   "mkt": "BTC",
+   "agent": "momentum",
+   "kind": "final",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-12-26T15:00:00",
+   "stop": 48831.789103207935,
+   "target": 50344.09366858414,
+   "dist": 504.1015217920668,
+   "cost_r": 0.11744274950715232,
+   "trend": "UP",
+   "fill_after": "2026-12-26T16:06:56",
+   "flag": "",
+   "rule_id": "mom.pullback_up",
+   "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "BTC|momentum|rule",
+   "mkt": "BTC",
+   "agent": "momentum",
+   "kind": "rule",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-12-26T15:00:00",
+   "stop": 48831.789103207935,
+   "target": 50344.09366858414,
+   "dist": 504.1015217920668,
+   "cost_r": 0.11744274950715232,
+   "trend": "UP",
+   "fill_after": "2026-12-26T16:06:56",
+   "rule_id": "mom.pullback_up",
+   "chop": false,
+   "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "BTC|time_machine|block",
+   "mkt": "BTC",
+   "agent": "time_machine",
+   "kind": "tm_block",
+   "d": "BUY",
+   "model": "code",
+   "signal_ts": "2026-12-26T15:00:00",
+   "stop": 48831.789103207935,
+   "target": 50344.09366858414,
+   "dist": 504.1015217920668,
+   "cost_r": 0.11744274950715232,
+   "trend": "UP",
+   "fill_after": "2026-12-26T16:06:56",
+   "stop_kind": "standard 1.5x ATR (no structure)"
   }
  ],
  "graded": [
@@ -54817,6 +54869,24 @@
    "v": {
     "trend": "BUY",
     "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-26T15:00:00",
+   "ai": false,
+   "v": {
+    "trend": "BUY",
+    "momentum": "BUY",
     "volatility": "WAIT",
     "levels": "WAIT",
     "special": "WAIT",
