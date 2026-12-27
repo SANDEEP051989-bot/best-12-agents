@@ -148,10 +148,10 @@
  },
  "last_decision": {
   "BTC": {
-   "time": "2026-12-26T20:48:34",
-   "decision": "WAIT",
-   "price": 49463.23046875,
-   "why": "no valid stop: the stop would need 2.9x ATR (more than 2.0x)"
+   "time": "2026-12-27T00:37:18",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (97 min)"
   },
   "GOLD": {
    "time": "2026-12-26T23:57:24",
