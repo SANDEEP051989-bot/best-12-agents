@@ -154,16 +154,16 @@
    "why": "strong zone only 0.58R away"
   },
   "GOLD": {
-   "time": "2026-12-27T13:53:07",
+   "time": "2026-12-27T19:04:16",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (4853 min)"
+   "why": "market closed or data old (5164 min)"
   },
   "OIL": {
-   "time": "2026-12-27T13:53:07",
+   "time": "2026-12-27T19:04:16",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (4853 min)"
+   "why": "market closed or data old (5164 min)"
   }
  },
  "last_report_sent": {
@@ -171,6 +171,6 @@
   "GOLD": "2026-12-24T03:00:00",
   "OIL": "2026-12-24T03:00:00"
  },
- "last_daily_pdf": "2026-12-26",
- "last_weekly_pdf": "2026-W51"
+ "last_daily_pdf": "2026-12-27",
+ "last_weekly_pdf": "2026-W52"
 }
