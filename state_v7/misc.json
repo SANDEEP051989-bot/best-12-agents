@@ -154,16 +154,16 @@
    "why": "only 3.02439 BUY votes (need 6)"
   },
   "GOLD": {
-   "time": "2026-12-27T06:24:29",
+   "time": "2026-12-27T13:53:07",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (4404 min)"
+   "why": "market closed or data old (4853 min)"
   },
   "OIL": {
-   "time": "2026-12-27T06:24:29",
+   "time": "2026-12-27T13:53:07",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (4404 min)"
+   "why": "market closed or data old (4853 min)"
   }
  },
  "last_report_sent": {
