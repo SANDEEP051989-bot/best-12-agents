@@ -154,16 +154,16 @@
    "why": "no valid stop: the stop would need 3.2x ATR (more than 2.0x)"
   },
   "GOLD": {
-   "time": "2026-12-27T19:04:16",
+   "time": "2026-12-27T23:11:41",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (5164 min)"
+   "why": "market closed or data old (5412 min)"
   },
   "OIL": {
-   "time": "2026-12-27T19:04:16",
+   "time": "2026-12-27T23:11:41",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (5164 min)"
+   "why": "market closed or data old (5412 min)"
   }
  },
  "last_report_sent": {
