@@ -779,6 +779,23 @@
    "cost_r": 0.12972942669737778,
    "trend": "UP",
    "fill_after": "2026-12-26T20:38:34"
+  },
+  {
+   "key": "BTC|special|own",
+   "mkt": "BTC",
+   "agent": "special",
+   "kind": "own",
+   "d": "BUY",
+   "model": "Groq openai/gpt-oss-20b",
+   "signal_ts": "2026-12-27T06:00:00",
+   "stop": 48918.78780811391,
+   "target": 50038.787665022166,
+   "dist": 373.33328563608455,
+   "cost_r": 0.1584389809007236,
+   "trend": "UP",
+   "fill_after": "2026-12-27T06:54:48",
+   "flag": "own judgement",
+   "rule_id": "spc.neutral"
   }
  ],
  "graded": [
@@ -54932,6 +54949,24 @@
     "volatility": "WAIT",
     "levels": "WAIT",
     "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "WAIT",
+    "bull": "WAIT",
+    "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2026-12-27T06:00:00",
+   "ai": true,
+   "v": {
+    "trend": "BUY",
+    "momentum": "BUY",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "BUY",
     "macro": "WAIT",
     "news": "WAIT",
     "mood": "WAIT",
