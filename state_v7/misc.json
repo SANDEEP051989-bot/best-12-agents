@@ -154,16 +154,16 @@
    "why": "no valid stop: the stop would need 2.0x ATR (more than 2.0x)"
   },
   "GOLD": {
-   "time": "2026-12-30T17:56:03",
-   "decision": "WAIT",
-   "price": 3530.800048828125,
-   "why": "no valid stop: the stop would need 3.9x ATR (more than 2.0x)"
+   "time": "2026-12-30T23:56:52",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (117 min)"
   },
   "OIL": {
-   "time": "2026-12-30T17:56:03",
-   "decision": "WAIT",
-   "price": 76.91000366210938,
-   "why": "no valid stop: the stop would need 7.6x ATR (more than 2.0x)"
+   "time": "2026-12-30T23:56:52",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (117 min)"
   }
  },
  "last_report_sent": {
