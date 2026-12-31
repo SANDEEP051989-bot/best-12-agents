@@ -97,7 +97,30 @@
  "trend_twin": {
   "open": {
    "BTC": null,
-   "GOLD": null,
+   "GOLD": {
+    "mkt": "GOLD",
+    "d": "SELL",
+    "signal_ts": "2026-12-31T05:00:00",
+    "entry_plan": 3580.39990234375,
+    "stop0": 3604.359306322266,
+    "dist": 23.959403978516043,
+    "t": [
+     3556.440498365234,
+     3532.481094386718,
+     3508.5216904082017,
+     3484.5622864296856
+    ],
+    "cost_r": 0.07471805028109692,
+    "kind": "trend",
+    "risk_pct": 0.5,
+    "risk_rs": 100.0,
+    "open_day": "2026-12-31",
+    "status": "open",
+    "events_sent": [],
+    "trail_atr": 2.5,
+    "fill_after": "2026-12-31T07:00:46",
+    "daily": "DOWN"
+   },
    "OIL": null
   },
   "closed": [
