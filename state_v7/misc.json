@@ -144,14 +144,14 @@
  "last_bar": {
   "GOLD": "2026-12-31T05:00:00",
   "OIL": "2026-12-31T05:00:00",
-  "BTC": "2026-12-31T01:00:00"
+  "BTC": "2026-12-31T09:00:00"
  },
  "last_decision": {
   "BTC": {
-   "time": "2026-12-31T02:32:08",
+   "time": "2026-12-31T10:38:10",
    "decision": "WAIT",
-   "price": 50827.1796875,
-   "why": "burst / funding shock - wait one candle"
+   "price": 50817.41015625,
+   "why": "no valid stop: the stop would need 6.0x ATR (more than 2.0x)"
   },
   "GOLD": {
    "time": "2026-12-31T07:10:46",
@@ -167,7 +167,7 @@
   }
  },
  "last_report_sent": {
-  "BTC": "2026-12-31T02:00:00",
+  "BTC": "2026-12-31T10:00:00",
   "GOLD": "2026-12-31T06:00:00",
   "OIL": "2026-12-31T06:00:00"
  },
