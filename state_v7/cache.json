@@ -6,7 +6,7 @@
  },
  "flows": {
   "day": "2027-01-01",
-  "tried": "2027-01-01T03:08:14",
+  "tried": "2027-01-01T11:45:03",
   "cot_GOLD": {
    "net": 104473.0,
    "rank": 0.23870967741935484
@@ -16,8 +16,8 @@
    "rank": 0.06451612903225806
   },
   "wti_spread": {
-   "spread": 0.48,
-   "chg5": -0.66,
+   "spread": 0.47,
+   "chg5": -0.37,
    "contracts": "CLG27.NYM - CLH27.NYM"
   }
  },
@@ -34,7 +34,7 @@
     "impact": "High"
    }
   ],
-  "fetched": "2027-01-01T03:08:14"
+  "fetched": "2027-01-01T11:45:03"
  },
  "news_seen": {},
  "last_report_text": {
