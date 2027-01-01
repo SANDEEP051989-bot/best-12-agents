@@ -144,14 +144,14 @@
  "last_bar": {
   "GOLD": "2026-12-31T20:00:00",
   "OIL": "2026-12-31T20:00:00",
-  "BTC": "2026-12-31T17:00:00"
+  "BTC": "2027-01-01T07:00:00"
  },
  "last_decision": {
   "BTC": {
-   "time": "2027-01-01T00:20:51",
-   "decision": "MARKET CLOSED",
-   "price": null,
-   "why": "market closed or data old (261 min)"
+   "time": "2027-01-01T08:06:30",
+   "decision": "WAIT",
+   "price": 49341.390625,
+   "why": "no trend"
   },
   "GOLD": {
    "time": "2027-01-01T03:08:14",
@@ -167,7 +167,7 @@
   }
  },
  "last_report_sent": {
-  "BTC": "2026-12-31T18:00:00",
+  "BTC": "2027-01-01T08:00:00",
   "GOLD": "2026-12-31T21:00:00",
   "OIL": "2026-12-31T21:00:00"
  },
