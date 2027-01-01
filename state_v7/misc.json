@@ -154,16 +154,16 @@
    "why": "market closed or data old (261 min)"
   },
   "GOLD": {
-   "time": "2026-12-31T22:07:02",
-   "decision": "WAIT",
-   "price": 3583.699951171875,
-   "why": "US holiday or early-close day - no new gold/WTI trades after 10:00 New York"
+   "time": "2027-01-01T03:08:14",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (308 min)"
   },
   "OIL": {
-   "time": "2026-12-31T22:07:02",
-   "decision": "WAIT",
-   "price": 80.61000061035156,
-   "why": "daily view against the trend"
+   "time": "2027-01-01T03:08:14",
+   "decision": "MARKET CLOSED",
+   "price": null,
+   "why": "market closed or data old (308 min)"
   }
  },
  "last_report_sent": {
