@@ -154,16 +154,16 @@
    "why": "extreme volatility"
   },
   "GOLD": {
-   "time": "2027-01-01T20:22:59",
+   "time": "2027-01-02T01:31:49",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (1343 min)"
+   "why": "market closed or data old (1652 min)"
   },
   "OIL": {
-   "time": "2027-01-01T20:22:59",
+   "time": "2027-01-02T01:31:49",
    "decision": "MARKET CLOSED",
    "price": null,
-   "why": "market closed or data old (1343 min)"
+   "why": "market closed or data old (1652 min)"
   }
  },
  "last_report_sent": {
