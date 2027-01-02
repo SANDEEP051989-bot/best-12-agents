@@ -6,7 +6,7 @@
  },
  "flows": {
   "day": "2027-01-02",
-  "tried": "2027-01-02T01:31:49",
+  "tried": "2027-01-02T08:23:21",
   "cot_GOLD": {
    "net": 104473.0,
    "rank": 0.23870967741935484
@@ -32,9 +32,14 @@
     "title": "FOMC Meeting Minutes",
     "time": "2026-12-30T19:00:00",
     "impact": "High"
+   },
+   {
+    "title": "President Trump Speaks",
+    "time": "2027-01-02T14:00:00",
+    "impact": "Medium"
    }
   ],
-  "fetched": "2027-01-02T01:31:49"
+  "fetched": "2027-01-02T08:23:21"
  },
  "news_seen": {},
  "last_report_text": {
