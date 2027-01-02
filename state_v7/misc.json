@@ -144,14 +144,14 @@
  "last_bar": {
   "GOLD": "2026-12-31T20:00:00",
   "OIL": "2026-12-31T20:00:00",
-  "BTC": "2027-01-01T21:00:00"
+  "BTC": "2027-01-02T02:00:00"
  },
  "last_decision": {
   "BTC": {
-   "time": "2027-01-01T22:40:38",
+   "time": "2027-01-02T03:22:10",
    "decision": "WAIT",
-   "price": 47785.26171875,
-   "why": "extreme volatility"
+   "price": 47161.66015625,
+   "why": "no valid stop: the stop would need 5.9x ATR (more than 2.0x)"
   },
   "GOLD": {
    "time": "2027-01-02T01:31:49",
@@ -167,7 +167,7 @@
   }
  },
  "last_report_sent": {
-  "BTC": "2027-01-01T22:00:00",
+  "BTC": "2027-01-02T03:00:00",
   "GOLD": "2026-12-31T21:00:00",
   "OIL": "2026-12-31T21:00:00"
  },
