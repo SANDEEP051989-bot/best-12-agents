@@ -1,7 +1,7 @@
 {
  "skip_until": {
   "gemini|gemini-3.5-flash-lite": "2026-11-10T08:05:00",
-  "openrouter|google/gemma-4-31b-it:free": "2026-12-22T20:13:16",
+  "openrouter|google/gemma-4-31b-it:free": "2027-01-02T12:21:06",
   "groq|whisper-large-v3": "2026-11-17T06:02:40",
   "groq|canopylabs/orpheus-v1-english": "2026-12-18T02:26:48"
  },
@@ -9,7 +9,7 @@
   "groq|openai/gpt-oss-20b": 0,
   "gemini|gemini-3.5-flash-lite": 0,
   "groq|qwen/qwen3.8-27b": 0,
-  "openrouter|google/gemma-4-31b-it:free": 2,
+  "openrouter|google/gemma-4-31b-it:free": 0,
   "groq|llama-3.3-70b-versatile": 1,
   "groq|openai/gpt-oss-120b": 0,
   "openrouter|nvidia/nemotron-3-ultra-550b-a55b:free": 2,
@@ -331,6 +331,38 @@
   "2026-W52|macro|Gemini gemini-3.5-flash-lite": [
    1,
    0
+  ],
+  "2026-W53|trend|Groq openai/gpt-oss-20b": [
+   1,
+   0
+  ],
+  "2026-W53|daily_view|Groq openai/gpt-oss-20b": [
+   1,
+   0
+  ],
+  "2026-W53|momentum|Gemini gemini-3.5-flash-lite": [
+   1,
+   0
+  ],
+  "2026-W53|volatility|Groq meta-llama/llama-prompt-guard-2-22m": [
+   2,
+   0
+  ],
+  "2026-W53|volatility|Gemini gemini-3.5-flash-lite": [
+   1,
+   0
+  ],
+  "2026-W53|levels|Groq qwen/qwen3.8-27b": [
+   1,
+   0
+  ],
+  "2026-W53|special|Groq openai/gpt-oss-20b": [
+   1,
+   0
+  ],
+  "2026-W53|mood|Groq openai/gpt-oss-20b": [
+   2,
+   1
   ]
  },
  "errors": {
@@ -349,7 +381,9 @@
   "2026-12-22|gemini|503": 1,
   "2026-12-27|gemini|503": 1,
   "2026-12-27|groq|400": 3,
-  "2026-12-27|openrouter|429": 6
+  "2026-12-27|openrouter|429": 6,
+  "2027-01-02|groq|400": 3,
+  "2027-01-02|openrouter|429": 3
  },
  "discovered": {
   "day": "2027-01-02",

@@ -96,7 +96,30 @@
  },
  "trend_twin": {
   "open": {
-   "BTC": null,
+   "BTC": {
+    "mkt": "BTC",
+    "d": "SELL",
+    "signal_ts": "2027-01-02T10:00:00",
+    "entry_plan": 47122.2109375,
+    "stop0": 47674.55087512277,
+    "dist": 552.3399376227663,
+    "t": [
+     46569.87099987723,
+     46017.531062254464,
+     45465.1911246317,
+     44912.851187008935
+    ],
+    "cost_r": 0.10237654254800577,
+    "kind": "trend",
+    "risk_pct": 0.5,
+    "risk_rs": 100.0,
+    "open_day": "2027-01-02",
+    "status": "open",
+    "events_sent": [],
+    "trail_atr": 3.0,
+    "fill_after": "2027-01-02T11:11:06",
+    "daily": "NEUTRAL"
+   },
    "GOLD": {
     "mkt": "GOLD",
     "d": "SELL",

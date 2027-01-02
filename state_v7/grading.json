@@ -667,6 +667,57 @@
    "trend": "DOWN",
    "fill_after": "2027-01-02T03:12:10",
    "stop_kind": "standard 1.5x ATR (no structure)"
+  },
+  {
+   "key": "BTC|bull|final",
+   "mkt": "BTC",
+   "agent": "bull",
+   "kind": "final",
+   "d": "BUY",
+   "model": "Gemini gemini-3.5-flash-lite",
+   "signal_ts": "2027-01-02T10:00:00",
+   "stop": 46569.87099987723,
+   "target": 48226.890812745536,
+   "dist": 552.3399376227663,
+   "cost_r": 0.10237654254800577,
+   "trend": "DOWN",
+   "fill_after": "2027-01-02T11:11:06",
+   "flag": "",
+   "rule_id": "bull.ai"
+  },
+  {
+   "key": "BTC|bear|final",
+   "mkt": "BTC",
+   "agent": "bear",
+   "kind": "final",
+   "d": "SELL",
+   "model": "Groq qwen/qwen3.8-27b",
+   "signal_ts": "2027-01-02T10:00:00",
+   "stop": 47674.55087512277,
+   "target": 46017.531062254464,
+   "dist": 552.3399376227663,
+   "cost_r": 0.10237654254800577,
+   "trend": "DOWN",
+   "fill_after": "2027-01-02T11:11:06",
+   "flag": "",
+   "rule_id": "bear.ai"
+  },
+  {
+   "key": "BTC|bear|rule",
+   "mkt": "BTC",
+   "agent": "bear",
+   "kind": "rule",
+   "d": "SELL",
+   "model": "code",
+   "signal_ts": "2027-01-02T10:00:00",
+   "stop": 47674.55087512277,
+   "target": 46017.531062254464,
+   "dist": 552.3399376227663,
+   "cost_r": 0.10237654254800577,
+   "trend": "DOWN",
+   "fill_after": "2027-01-02T11:11:06",
+   "rule_id": "bear.code",
+   "chop": false
   }
  ],
  "graded": [
@@ -61878,6 +61929,24 @@
     "mood": "SELL",
     "bull": "WAIT",
     "bear": "WAIT",
+    "time_machine": "WAIT"
+   }
+  },
+  {
+   "mkt": "BTC",
+   "ts": "2027-01-02T10:00:00",
+   "ai": true,
+   "v": {
+    "trend": "SELL",
+    "momentum": "WAIT",
+    "volatility": "WAIT",
+    "levels": "WAIT",
+    "special": "WAIT",
+    "macro": "WAIT",
+    "news": "WAIT",
+    "mood": "SELL",
+    "bull": "BUY",
+    "bear": "SELL",
     "time_machine": "WAIT"
    }
   }
